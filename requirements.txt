@@ -1,0 +1,37 @@
+# Core
+python-dotenv
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langgraph
+
+# Model providers (install the ones you use)
+langchain-mistralai
+langchain-openai
+langchain-google-genai
+langchain-groq
+langchain-anthropic
+
+# RAG: embeddings, vector store, documents
+langchain-huggingface
+langchain-chroma
+sentence-transformers
+chromadb
+pypdf
+fonttools
+
+# Agent tools
+tavily-python
+duckduckgo-search
+wikipedia
+requests
+beautifulsoup4
+
+# Structured output and utilities
+pydantic
+tiktoken
+
+# Notebooks and UI (optional)
+ipykernel
+streamlit
